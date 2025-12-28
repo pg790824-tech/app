@@ -20,7 +20,7 @@ function App() {
           <Routes>
             <Route
               path="/"
-              element=(
+              element={
                 <>
                   <Hero />
                   <About />
@@ -30,7 +30,7 @@ function App() {
                   <Contact />
                   <Footer />
                 </>
-              )
+              }
             />
           </Routes>
           <Toaster />
